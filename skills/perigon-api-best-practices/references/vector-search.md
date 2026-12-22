@@ -53,8 +53,6 @@ The `filter` parameter supports complex Boolean logic for structured filtering:
 
 Each filter field also has an `exclude` variant: `excludeCity`, `excludeCompanyDomain`, `excludeCompanyId`, `excludeCompanySymbol`, `excludeCountry`, `excludeCounty`, `excludeLabel`, `excludeLanguage`, `excludeLocationsCountry`, `excludePersonName`, `excludePersonWikidataId`, `excludeSource`, `excludeState`, `excludeTopic`
 
-**Coordinate filters:** `coordinates` and `sourceCoordinates` objects with `lat`, `lon`, `radius` for geo-based filtering.
-
 ### Response
 
 ```json
